@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+fastapi>=0.110,<1
+uvicorn>=0.29,<1
+requests>=2.31,<3
+pandas>=2.0,<3
+mootdx>=0.11,<1
+
